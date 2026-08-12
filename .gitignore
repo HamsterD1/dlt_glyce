@@ -115,3 +115,7 @@ venv.bak/
 
 # mac book 
 .DS_Store
+glyce/fonts/
+*.ttf
+*.ttc
+*.otf
